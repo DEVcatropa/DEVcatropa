@@ -10,7 +10,7 @@ I build practical web and mobile projects, turning ideas into clear requirements
 
 A responsive pixel-art habit game where completed tasks generate aura and move a spaceship between planets. Built with HTML, CSS, JavaScript, Canvas 2D, and localStorage.
 
-### [Alexander Catropa: Chessblade](https://github.com/DEVcatropa/alexander-catropa-chessblade)
+### [Alexander Catropa: Chessblade](https://github.com/DEVcatropa/alexander-catropa-chessblade) · [Live demo](https://devcatropa.github.io/alexander-catropa-chessblade/)
 
 A mobile-first fantasy chess game built with Flutter and Dart. It includes local two-player and casual AI modes, legal-move validation, move history, PGN export, and shareable match messages. I defined the product concept and UX requirements, guided an AI-assisted implementation, and validated it with Flutter analysis and tests.
 
