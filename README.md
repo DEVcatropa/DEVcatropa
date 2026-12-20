@@ -14,6 +14,10 @@ A responsive pixel-art habit game where completed tasks generate aura and move a
 
 A mobile-first fantasy chess game built with Flutter and Dart. It includes local two-player and casual AI modes, legal-move validation, move history, PGN export, and shareable match messages. I defined the product concept and UX requirements, guided an AI-assisted implementation, and validated it with Flutter analysis and tests.
 
+### [Habit Tracker (full stack)](https://github.com/DEVcatropa/habit-tracker-fullstack)
+
+A full-stack habit tracker with user accounts: React front end, Node.js/Express REST API with JWT login and bcrypt-hashed passwords, and SQLite through Prisma. Includes a 7-day check-in grid, streaks, and API tests with Vitest and Supertest. Built with AI assistance and run locally (no hosted demo).
+
 ## Technologies
 
 - **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Sass, Bootstrap
@@ -38,6 +42,6 @@ A mobile-first fantasy chess game built with Flutter and Dart. It includes local
 
 Sou estudante de Engenharia de Software e desenvolvedor full-stack, com experiência em projetos remotos, freelance e empresariais. Crio projetos web e mobile e gosto de transformar ideias em funcionalidades claras e úteis. Minha formação em Engenharia Civil contribui para uma abordagem estruturada de resolução de problemas.
 
-No **Rotina Quest**, criei um jogo de hábitos em pixel art. No **Chessblade**, defini o conceito e os requisitos de experiência e conduzi uma implementação com apoio de IA, validada com análise e testes.
+No **Rotina Quest**, criei um jogo de hábitos em pixel art. No **Chessblade**, defini o conceito e os requisitos de experiência e conduzi uma implementação com apoio de IA, validada com análise e testes. No **Habit Tracker**, montei com apoio de IA um app full stack com React, API em Node.js, login com JWT e banco SQLite via Prisma, com testes automatizados.
 
 Estou aberto a oportunidades em desenvolvimento de software. Contato: [devcatropa@gmail.com](mailto:devcatropa@gmail.com).
