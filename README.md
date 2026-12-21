@@ -36,10 +36,27 @@ An **open-source voice assistant for developers**. Ask out loud *"did my build p
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Dra. Patti Lee**](https://drapattilee.com.br) · [live](https://drapattilee.com.br) | Live website for a cardiologist in São Paulo: services, five care locations, FAQ and WhatsApp booking | HTML · CSS · JavaScript · Netlify |
 | [**Jarvinho**](https://github.com/DEVcatropa/jarvinho) | Open-source voice assistant for developers (Android) | Flutter · Dart · LLM APIs · GitHub Actions |
 | [**Habit Tracker**](https://github.com/DEVcatropa/habit-tracker-fullstack) | Full-stack app with accounts, streaks and a 7-day check-in grid | React · Node.js/Express · JWT · bcrypt · Prisma · SQLite · Vitest |
 | [**Chessblade**](https://github.com/DEVcatropa/alexander-catropa-chessblade) · [play](https://devcatropa.github.io/alexander-catropa-chessblade/) | Mobile-first fantasy chess: local multiplayer, casual AI, PGN export | Flutter · Dart |
 | [**Rotina Quest**](https://github.com/DEVcatropa/rotina-quest) · [play](https://devcatropa.github.io/rotina-quest/) | Pixel-art habit game: tasks become aura that flies your ship between planets | HTML · CSS · JavaScript · Canvas 2D |
+
+### 📸 Take a look
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://drapattilee.com.br"><img src="site-dra-patti-lee.png" alt="Home page of the Dra. Patti Lee website"></a><br><b>Dra. Patti Lee</b></td>
+<td width="50%" align="center"><a href="https://github.com/DEVcatropa/habit-tracker-fullstack"><img src="https://raw.githubusercontent.com/DEVcatropa/habit-tracker-fullstack/HEAD/docs/screenshot-desktop.png" alt="Habit Tracker on desktop"></a><br><b>Habit Tracker</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://devcatropa.github.io/alexander-catropa-chessblade/"><img src="https://raw.githubusercontent.com/DEVcatropa/alexander-catropa-chessblade/HEAD/print-desktop.png" alt="Chessblade on desktop"></a><br><b>Chessblade</b></td>
+<td width="50%" align="center"><a href="https://devcatropa.github.io/rotina-quest/"><img src="https://raw.githubusercontent.com/DEVcatropa/rotina-quest/HEAD/print-desktop.png" alt="Rotina Quest on desktop"></a><br><b>Rotina Quest</b></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><a href="https://github.com/DEVcatropa/jarvinho"><img src="https://raw.githubusercontent.com/DEVcatropa/jarvinho/HEAD/docs/screenshots/chat-pt-BR.png" width="30%" alt="Jarvinho chat in Portuguese"> <img src="https://raw.githubusercontent.com/DEVcatropa/jarvinho/HEAD/docs/screenshots/github-en.png" width="30%" alt="Jarvinho GitHub panel"> <img src="https://raw.githubusercontent.com/DEVcatropa/jarvinho/HEAD/docs/screenshots/settings-pt-BR.png" width="30%" alt="Jarvinho settings"></a><br><b>Jarvinho</b></td>
+</tr>
+</table>
 
 I'm open about my process: I define the product, the requirements and the UX, and I use AI-assisted development to build faster, validating everything with static analysis and automated tests.
 
@@ -114,6 +131,8 @@ Sou estudante de Engenharia de Software e desenvolvedor full-stack e mobile, em 
 Agora estou construindo o **[Jarvinho](https://github.com/DEVcatropa/jarvinho)**, um assistente de voz open source para desenvolvedores: você pergunta em voz alta "meu build passou?" e ouve a resposta. Funciona com Claude, OpenAI ou uma IA local com Ollama, sem servidor, e as chaves ficam só no aparelho.
 
 Também fiz um **app full stack de hábitos** (React, Node.js, JWT, Prisma), o **Chessblade** (xadrez em Flutter) e o **Rotina Quest** (jogo de hábitos em pixel art).
+
+No ar: o **[site da Dra. Patti Lee](https://drapattilee.com.br)**, cardiologista em São Paulo, com agendamento pelo WhatsApp.
 
 **Posso ajudar com:** sites e sistemas web completos, APIs em Node.js ou Java, apps Flutter, recursos de IA (chat e voz) e automação com GitHub Actions.
 
