@@ -36,7 +36,7 @@ An **open-source voice assistant for developers**. Ask out loud *"did my build p
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Dra. Patti Lee**](https://drapattilee.com.br) · [live](https://drapattilee.com.br) | Live website for a cardiologist in São Paulo: services, five care locations, FAQ and WhatsApp booking | HTML · CSS · JavaScript · Netlify |
+| [**Dra. Patti Lee**](https://github.com/DEVcatropa/site-dra-patti) · [live](https://drapattilee.com.br) | Live website for a cardiologist in São Paulo: services, five care locations, FAQ and WhatsApp booking | HTML · CSS · JavaScript · Netlify |
 | [**Jarvinho**](https://github.com/DEVcatropa/jarvinho) | Open-source voice assistant for developers (Android) | Flutter · Dart · LLM APIs · GitHub Actions |
 | [**Habit Tracker**](https://github.com/DEVcatropa/habit-tracker-fullstack) | Full-stack app with accounts, streaks and a 7-day check-in grid | React · Node.js/Express · JWT · bcrypt · Prisma · SQLite · Vitest |
 | [**Chessblade**](https://github.com/DEVcatropa/alexander-catropa-chessblade) · [play](https://devcatropa.github.io/alexander-catropa-chessblade/) | Mobile-first fantasy chess: local multiplayer, casual AI, PGN export | Flutter · Dart |
